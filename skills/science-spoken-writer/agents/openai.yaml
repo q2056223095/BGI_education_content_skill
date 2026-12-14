@@ -1,0 +1,4 @@
+interface:
+  display_name: "中文科学口播"
+  short_description: "把科学材料写成可直读的中文口播稿，也能精修改稿、核查转写错字与数字单位"
+  default_prompt: "用 $science-spoken-writer 把以下材料写成一条 60 秒中文科学口播，并标出待核实的事实。"

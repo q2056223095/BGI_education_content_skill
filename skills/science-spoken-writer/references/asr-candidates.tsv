@@ -1,0 +1,57 @@
+pattern	kind	action	suggestion	anchors
+肠道军群	literal	context	肠道菌群	微生物|多样性|组成|结构|益生菌|菌株
+长岛军群	literal	context	肠道菌群	微生物|多样性|组成|结构|益生菌|菌株
+长大军群	literal	context	肠道菌群	微生物|多样性|组成|结构|益生菌|菌株
+长道军群	literal	context	肠道菌群	微生物|多样性|组成|结构|益生菌|菌株
+条军群	literal	review	肠道菌群 / 调菌群	肠|微生物|调节
+调均群	literal	context	调菌群	肠|微生物|调节
+军群	literal	context	菌群	多样性|益生菌|肠道|口腔|微生物|菌株
+医生军	literal	review	益生菌 / 医生圈等，依语境确认	肠道|补充|宠物|职业
+策讯	literal	context	测序	基因|DNA|样本|序列
+策金	literal	context	测基因	遗传|检测|基因
+金组	literal	context	基因组	基因|遗传|DNA|序列
+金编辑	literal	context	基因编辑	基因|遗传|DNA|技术
+筋检测	literal	context	基因检测	基因|基因组|样本|遗传
+测金主	literal	context	测基因组	基因|技术|遗传|DNA
+小路精华	literal	review	小鹿精华，按实际品牌核对	产品|品牌
+我是爷爷	literal	review	介绍者确为尹烨时核对人名	大家好|这里是
+我是演员	literal	review	可为正常职业表述，确认身份	大家好|这里是
+影音	literal	review	通常为正常词，自称场景才核人名	我是|大家好|您好
+影烟	literal	review	自称场景核对是否为尹烨	我是|大家好
+饮业	literal	review	按自称或行业语境核对	我是|大家好|餐饮
+一老师	literal	review	称呼是否为尹老师，核对说话人	尹烨|尹老师
+姨老师	literal	review	核对称呼或是否是有意玩笑	尹烨|尹老师
+银总	literal	review	确认人名或称谓	尹烨|大家好
+汪健	literal	review	若指华大集团相关人士可核对汪建	董事长|华大|登山
+王健董事长	literal	review	核对是否为汪建或另一位同名人士	华大|登山
+山东生民	literal	review	如为 iPSC 主题核对山中伸弥	iPSC|京都大学|干细胞
+秋春童	literal	review	核对丘成桐	数学|几何|菲尔兹
+弹幕制结构	literal	context	蛋白质结构	AlphaFold|氨基酸|折叠
+弹幕制	literal	context	蛋白质	AlphaFold|氨基酸|折叠
+脑机借口	literal	context	脑机接口	大脑|脑机|神经
+氧感汁	literal	context	氧感知	细胞|低氧|氧气
+氧氛压	literal	context	氧分压	高原|氧气|低氧
+静职	literal	review	依语境确认是否为颈椎	枕头|椎|脊柱|睡姿
+追减盘	literal	context	椎间盘	脊柱|颈椎|突出
+静态序率	literal	review	核对是否为静态心率	运动|心率|心跳
+太水化合物	literal	context	碳水化合物	食物|营养|热量|血糖
+反食脂肪	literal	context	反式脂肪	脂肪酸|营养|配料|油
+既爱指	literal	review	核对是否为 GI 值	血糖|升糖|饮食
+艾赛密	literal	review	按配料表核对安赛蜜	配料|甜味剂|饮料
+雷怕酶素	literal	review	按正式资料核对雷帕霉素	用药|药物|抑制剂
+IPFC	literal	review	干细胞语境下核对 iPSC	诱导|干细胞|山中伸弥
+被证为	literal	review	科学哲学语境下核对是否为“被证伪”	可证伪|科学|假说
+科学求义	literal	review	核对原音，候选为科学求真	证伪|科学|技术
+解密联系	literal	context	紧密联系	科学|技术|区别
+巨生智能	literal	context	具身智能	智能体|机器人|人工智能
+化碱成蝶	literal	context	化茧成蝶	蝴蝶|毛毛虫|羽化
+到足且长	literal	context	道阻且长	行则将至|道路|前行
+另批习近	literal	context	另辟蹊径	方法|路径|方案
+青赖	literal	preserve	若在拆字或玩梗则保留，常规语境核对青睐	眼球|拆字|玩梗
+随隆	literal	preserve	如为已确认的品牌或专名则保留	藏语|风|氧气|品牌
+三猫家庭	literal	preserve	如为特意对仗则保留	猫|三娃
+一趴山	literal	review	正式术语可能为 EPAS1，谐音助记可保留	高原|低氧|基因
+六十一个剑级队	literal	review	疑似碱基对，须核数量与单位	DNA|来自|基因组
+六十一个剑级	literal	review	疑似碱基对，须核数量与单位	DNA|来自|基因组
+[0-9一二两三四五六七八九十百零〇]+[ \t]*万[ \t]*一个细胞	regex	review	核对计数单位、数量级或是否在说单价	人体|数量|总数|成本|单价
+[0-9]+(?:\.[0-9]+)?[ \t]*(?:千克|公斤|KG|kg)(?=[^。！？!?；;]{0,14}(?:热量|千卡|卡路里))	regex	review	核对质量单位和能量单位各修饰哪个量	热量|千卡|卡路里
